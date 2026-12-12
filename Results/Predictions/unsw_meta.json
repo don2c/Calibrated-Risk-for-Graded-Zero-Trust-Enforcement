@@ -1,0 +1,61 @@
+{
+ "num": [
+  "dur",
+  "sbytes",
+  "dbytes",
+  "sloss",
+  "dloss",
+  "sload",
+  "dload",
+  "spkts",
+  "dpkts",
+  "swin",
+  "dwin",
+  "stcpb",
+  "dtcpb",
+  "smeansz",
+  "dmeansz",
+  "trans_depth",
+  "res_bdy_len",
+  "sjit",
+  "djit",
+  "sintpkt",
+  "dintpkt",
+  "tcprtt",
+  "synack",
+  "ackdat",
+  "is_sm_ips_ports",
+  "ct_flw_http_mthd",
+  "is_ftp_login",
+  "ct_ftp_cmd",
+  "ct_srv_src",
+  "ct_srv_dst",
+  "ct_dst_ltm",
+  "ct_src_ ltm",
+  "ct_src_dport_ltm",
+  "ct_dst_sport_ltm",
+  "ct_dst_src_ltm"
+ ],
+ "cat": [
+  "proto",
+  "state",
+  "service"
+ ],
+ "card": [
+  136,
+  17,
+  14
+ ],
+ "classes": [
+  "Normal",
+  "Analysis",
+  "Backdoor",
+  "DoS",
+  "Exploits",
+  "Fuzzers",
+  "Generic",
+  "Reconnaissance",
+  "Shellcode",
+  "Worms"
+ ]
+}
