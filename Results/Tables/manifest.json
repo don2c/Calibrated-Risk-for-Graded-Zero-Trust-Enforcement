@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "tables": [
+    "aabac_sensitivity.csv",
+    "cross_day_results.csv",
+    "figure4_enforcement_tradeoff.csv",
+    "figure5a_training_curve.csv",
+    "figure5b_window_sensitivity.csv",
+    "figure5c_ablation.csv",
+    "per_class_f1.csv",
+    "robustness.csv",
+    "runtime_and_model_size.csv",
+    "statistical_summary.csv",
+    "statistical_tests_mcnemar.csv",
+    "table1_capability_comparison.csv",
+    "table2_benchmarks.csv",
+    "table3_detection_results.csv",
+    "table4_published_results.csv",
+    "table5_enforcement_results.csv"
+  ],
+  "source_results": "results/runs"
+}

@@ -1,0 +1,4 @@
+dataset,total_flows,classes,numeric_features,categorical_features,split,train_flows_used,validation_flows_used,test_flows,test_attack_share_percent,note
+UNSW-NB15,2540047,10,35,3,deciles 0-6/7/8-9,372731,109455,508009,19.5,training and validation retain every attack plus 200000/60000 sampled normal flows
+CICDDoS2019,258311,8,65,1,per-class 70/10/20,180814,25830,51667,79.7,all sampled flows
+CICDDoS2019-X,428396,8,65,1,12 January / 11 March,153073,17012,258311,79.7,Portmap is unseen during training

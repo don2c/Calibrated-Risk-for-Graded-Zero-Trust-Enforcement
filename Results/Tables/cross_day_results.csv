@@ -1,0 +1,6 @@
+model,known_class_accuracy_percent,known_class_macro_f1_percent,unseen_portmap_detection_percent,benign_fpr_percent
+HTTA,94.1848,83.2308,99.7792,0.3577
+HTTA W=1,96.9813,83.7354,99.8344,0.5879
+Random forest,78.6693,69.1231,99.8344,0.1465
+XGBoost,96.8269,86.514,99.8896,0.1845
+CNN-BiLSTM,95.7208,84.0992,99.4481,0.1046

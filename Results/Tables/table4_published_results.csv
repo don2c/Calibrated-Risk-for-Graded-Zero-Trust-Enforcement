@@ -1,0 +1,11 @@
+work,dataset,protocol,reported_result
+TE2T [7],UNSW,random,"Acc 99.27, F1 99.22"
+TransNeSt [47],UNSW,random,F1 91.92
+Chinnasamy [9],UNSW,random,approximately 99 (multi-class)
+ElSalamony [11],UNSW,per-destination 80/20,"Acc 90, macro-F1 82"
+HTTA,UNSW,chronological,"Acc 95.75, macro-F1 53.81"
+Kanagaraj [24],DDoS19,5-fold CV,Acc 99.95
+Hayouni [16],DDoS19,random,Acc >99 (7/13 classes)
+Angulo [4],DDoS19,"held-out, 9 classes","Acc 91.26, macro-F1 92.01"
+Samwel [32],DDoS19,chronological,weighted F1 84.7
+HTTA,DDoS19,chronological per class,"Acc 99.05, macro-F1 85.52"

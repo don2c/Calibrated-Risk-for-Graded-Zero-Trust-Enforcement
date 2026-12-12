@@ -1,0 +1,4 @@
+dataset,seeds,macro_f1_mean_percent,macro_f1_sd_points,bootstrap_ci95_low_percent,bootstrap_ci95_high_percent
+unsw,3,53.8148,0.4206,53.5764,55.2916
+ddos,3,85.5241,0.0466,85.1673,85.7952
+ddosx,1,72.5269,0.0,72.4796,72.5711

@@ -1,0 +1,15 @@
+dataset,configuration,tag,macro_f1_percent
+UNSW-NB15,HTTA final,ple,54.3428
+UNSW-NB15,linear tokens,full,50.8374
+UNSW-NB15,without decay bias,nodecay,50.8036
+UNSW-NB15,without class weights,nowce,
+UNSW-NB15,without feature groups,flat,50.629
+UNSW-NB15,without temporal level,W1,45.4936
+UNSW-NB15,without groups and temporal level,flatW1,48.1903
+CICDDoS2019,HTTA final,ple,85.4835
+CICDDoS2019,linear tokens,full,85.2659
+CICDDoS2019,without decay bias,nodecay,85.2
+CICDDoS2019,without class weights,nowce,84.882
+CICDDoS2019,without feature groups,flat,85.366
+CICDDoS2019,without temporal level,W1,73.0248
+CICDDoS2019,without groups and temporal level,flatW1,77.4176

@@ -1,0 +1,10 @@
+work,feature_hierarchy,temporal,leakage_aware,calibrated,abac_or_zero_trust,enforcement_evaluation
+Xin and Xu [38],no,no,partial,yes,no,no
+TransNeSt [47],partial,partial,no,no,no,no
+TE2T [7],no,no,no,no,partial,no
+TCG-IDS [37],no,yes,no,no,no,no
+A-THENA [29],no,yes,no,no,no,no
+ElSalamony et al. [11],no,yes,partial,no,no,no
+Jeong and Yang [21],no,no,no,no,yes,partial
+Ma and Chiu [26],no,no,no,no,yes,partial
+This work,yes,yes,yes,yes,yes,yes

@@ -1,0 +1,10 @@
+policy,delta,ACR_percent,ADR_percent,BFR_percent,BDR_percent
+IDS-gated (arg-max),,99.996,99.996,2.4294,2.4294
+Static bands on r,0.0,99.997,99.997,2.4482,2.4313
+Static bands on r,0.35,99.995,99.9828,2.4264,2.3983
+A-ABAC without trust,0.0,99.997,99.997,2.4599,2.4328
+A-ABAC,0.0,99.999,99.997,2.7581,2.4389
+A-ABAC without trust,0.3,99.996,87.1923,2.4304,0.3861
+A-ABAC,0.35,99.997,85.1973,2.4282,0.2854
+A-ABAC without trust,0.45,97.6801,0.0,2.2208,0.0
+A-ABAC,0.45,99.9687,0.004,2.4022,0.0

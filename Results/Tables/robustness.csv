@@ -1,0 +1,9 @@
+condition,HTTA_macro_f1_percent,XGBoost_macro_f1_percent
+clean,54.34,59.44
+noise0.1,18.38,37.56
+noise0.3,15.88,30.37
+noise0.5,14.4589,26.2893
+drop_volume,18.4815,18.4183
+drop_timing,14.2186,50.9684
+drop_protocol,47.3942,59.2549
+drop_context,9.7955,44.2439
