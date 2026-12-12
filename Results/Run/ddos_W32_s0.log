@@ -1,0 +1,10 @@
+Namespace(ds='ddos', seed=0, W=32, flat=False, nodecay=False, nowce=False, ep1=6, ep2=6, d=32, tag='W32', normal_train=200000, reuse_enc='results/ddos_full_s0_enc.pt') train=180814 val=25830 test=51667
+reused encoder results/ddos_full_s0_enc.pt
+embedded 258311 needed flows; scaled full-pass time 43.6s
+  temporal ep0 train_loss=1.0898 val_loss=0.1623 48s
+  temporal ep1 train_loss=0.5256 val_loss=0.1686 46s
+  temporal ep2 train_loss=0.5227 val_loss=0.1637 48s
+  temporal ep3 train_loss=0.5215 val_loss=0.1641 45s
+  temporal ep4 train_loss=0.5208 val_loss=0.1636 46s
+  temporal ep5 train_loss=0.5204 val_loss=0.1639 45s
+{"ds": "ddos", "tag": "W32", "seed": 0, "W": 32, "flat": false, "nodecay": false, "nowce": false, "T": 0.4382128417491913, "acc": 0.9904194166489249, "macro_f1": 0.8537149954296759, "macro_p": 0.8411028007333862, "macro_r": 0.8689756318161721, "weighted_f1": 0.9871279488626362, "mcc": 0.9884155442526922, "bin_acc": 0.9998451622892756, "dr": 0.9998056082033339, "fpr": 0.0, "bin_f1": 0.9999027946537059, "auc": 0.99996551385425, "per_class_f1": [0.9996196634021108, 0.9996108444675055, 0.998970310622962, 0.9756650443362891, 0.0, 0.996273418755424, 0.9976759199483538, 0.861904761904762], "train_time": 285.38210797309875, "n_params": 42616, "infer_ms_per_1k": 168.83994565220212}

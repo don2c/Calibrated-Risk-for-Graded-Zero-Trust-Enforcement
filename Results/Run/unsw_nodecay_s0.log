@@ -1,0 +1,9 @@
+Namespace(ds='unsw', seed=0, W=16, flat=False, nodecay=True, nowce=False, ep1=6, ep2=5, d=32, tag='nodecay', normal_train=200000, reuse_enc='results/unsw_full_s0_enc.pt') train=372731 val=109455 test=508009
+reused encoder results/unsw_full_s0_enc.pt
+embedded 2518018 needed flows; scaled full-pass time 193.6s
+  temporal ep0 train_loss=1.8694 val_loss=0.7399 39s
+  temporal ep1 train_loss=1.5981 val_loss=0.7288 38s
+  temporal ep2 train_loss=1.5848 val_loss=0.7209 37s
+  temporal ep3 train_loss=1.5765 val_loss=0.7248 37s
+  temporal ep4 train_loss=1.5724 val_loss=0.7218 36s
+{"ds": "unsw", "tag": "nodecay", "seed": 0, "W": 16, "flat": false, "nodecay": true, "nowce": false, "T": 0.5128963589668274, "acc": 0.9558452704578069, "macro_f1": 0.5080363574600634, "macro_p": 0.467385440617056, "macro_r": 0.6265695547676169, "weighted_f1": 0.961740606891882, "mcc": 0.8755692167138571, "bin_acc": 0.9795830388831694, "dr": 0.9992633480327356, "fpr": 0.02518634816292992, "bin_f1": 0.9502351021974859, "auc": 0.99875726919761, "per_class_f1": [0.9871569766146028, 0.12513368983957218, 0.0, 0.46825895663104966, 0.6215063950734249, 0.5263355729925292, 0.986651473221553, 0.7787041448308718, 0.44286636539703034, 0.14375], "train_time": 200.61194252967834, "n_params": 45532, "infer_ms_per_1k": 76.24361288643307}

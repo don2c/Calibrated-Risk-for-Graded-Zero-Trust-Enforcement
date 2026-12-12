@@ -1,0 +1,15 @@
+Namespace(ds='ddos', seed=0, W=16, flat=False, nodecay=False, nowce=False, ep1=6, ep2=6, d=32, tag='ple', normal_train=200000, reuse_enc='', ple=16) train=180814 val=25830 test=51667
+  flow ep0 train_loss=1.3683 val_loss=0.2845 109s
+  flow ep1 train_loss=0.6132 val_loss=0.2542 106s
+  flow ep2 train_loss=0.5906 val_loss=0.2420 106s
+  flow ep3 train_loss=0.5837 val_loss=0.2327 106s
+  flow ep4 train_loss=0.5791 val_loss=0.2276 105s
+  flow ep5 train_loss=0.5774 val_loss=0.2254 105s
+embedded 258311 needed flows; scaled full-pass time 42.9s
+  temporal ep0 train_loss=1.0702 val_loss=0.1640 18s
+  temporal ep1 train_loss=0.5223 val_loss=0.1642 16s
+  temporal ep2 train_loss=0.5204 val_loss=0.1595 17s
+  temporal ep3 train_loss=0.5192 val_loss=0.1585 17s
+  temporal ep4 train_loss=0.5183 val_loss=0.1592 18s
+  temporal ep5 train_loss=0.5177 val_loss=0.1580 18s
+{"val_macro_f1": 0.8718326597172358, "ple": 16, "d": 32, "ep1": 6, "ds": "ddos", "tag": "ple", "seed": 0, "W": 16, "flat": false, "nodecay": false, "nowce": false, "T": 0.46742990612983704, "acc": 0.9902645789382004, "macro_f1": 0.8548354483015421, "macro_p": 0.8468366774693307, "macro_r": 0.8635667590663315, "weighted_f1": 0.986924189047392, "mcc": 0.9882240834844362, "bin_acc": 0.9995161321539862, "dr": 0.999562618457501, "fpr": 0.0006658422904974793, "bin_f1": 0.9996962222195219, "auc": 0.9999974448286502, "per_class_f1": [0.9988116176260874, 0.9996108444675055, 0.9987545630234056, 0.9755284390211375, 0.0, 0.9961705386775593, 0.9974940564158581, 0.8723135271807838], "train_time": 787.8368537425995, "n_params": 75384, "infer_ms_per_1k": 165.93131043759243}

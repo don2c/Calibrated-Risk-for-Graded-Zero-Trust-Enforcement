@@ -1,0 +1,8 @@
+clean {'htta': 0.5434, 'xgb': 0.5944}
+noise0.1 {'htta': 0.1838, 'xgb': 0.3756}
+noise0.3 {'htta': 0.1588, 'xgb': 0.3037}
+noise0.5 {'htta': 0.1446, 'xgb': 0.2629}
+drop_volume {'htta': 0.1848, 'xgb': 0.1842}
+drop_timing {'htta': 0.1422, 'xgb': 0.5097}
+drop_protocol {'htta': 0.4739, 'xgb': 0.5925}
+drop_context {'htta': 0.098, 'xgb': 0.4424}

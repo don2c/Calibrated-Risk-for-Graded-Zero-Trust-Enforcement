@@ -1,0 +1,14 @@
+Namespace(ds='unsw', seed=1, W=16, flat=False, nodecay=False, nowce=False, ep1=6, ep2=5, d=32, tag='ple', normal_train=200000, reuse_enc='', ple=16) train=372731 val=109455 test=508009
+  flow ep0 train_loss=2.0573 val_loss=0.8268 100s
+  flow ep1 train_loss=1.6565 val_loss=0.7665 98s
+  flow ep2 train_loss=1.6256 val_loss=0.7517 102s
+  flow ep3 train_loss=1.6079 val_loss=0.7380 99s
+  flow ep4 train_loss=1.5965 val_loss=0.7275 99s
+  flow ep5 train_loss=1.5913 val_loss=0.7277 98s
+embedded 2517534 needed flows; scaled full-pass time 193.6s
+  temporal ep0 train_loss=1.8618 val_loss=0.6889 38s
+  temporal ep1 train_loss=1.5591 val_loss=0.6808 37s
+  temporal ep2 train_loss=1.5524 val_loss=0.6825 38s
+  temporal ep3 train_loss=1.5482 val_loss=0.6769 37s
+  temporal ep4 train_loss=1.5453 val_loss=0.6779 39s
+{"val_macro_f1": 0.5728131363091676, "ple": 16, "d": 32, "ep1": 6, "ds": "unsw", "tag": "ple", "seed": 1, "W": 16, "flat": false, "nodecay": false, "nowce": false, "T": 0.4997211694717407, "acc": 0.9575499646659803, "macro_f1": 0.5331367024168829, "macro_p": 0.5162034327096688, "macro_r": 0.6449669369316122, "weighted_f1": 0.963127592479493, "mcc": 0.8801895392477533, "bin_acc": 0.980449165270694, "dr": 0.9997275396833406, "fpr": 0.024222815666940564, "bin_f1": 0.95226652312661, "auc": 0.9989985192338388, "per_class_f1": [0.9877070992368302, 0.11594202898550725, 0.12658227848101267, 0.47573454610735444, 0.6264965823501241, 0.5480677707976395, 0.987248763684479, 0.7996019405398681, 0.4909090909090909, 0.17307692307692307], "train_time": 992.213937997818, "n_params": 63452, "infer_ms_per_1k": 76.226884318458}

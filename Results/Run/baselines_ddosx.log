@@ -1,0 +1,3 @@
+{"ds": "ddosx", "tag": "RF", "seed": 0, "acc": 0.6404, "macro_f1": 0.4557, "macro_p": 0.4882, "macro_r": 0.4978, "weighted_f1": 0.576, "mcc": 0.5792, "bin_acc": 0.8105, "dr": 0.7625, "fpr": 0.0015, "bin_f1": 0.8651, "auc": 0.9981, "train_time": 23.9306}
+{"ds": "ddosx", "tag": "XGB", "seed": 0, "acc": 0.9615, "macro_f1": 0.754, "macro_p": 0.7493, "macro_r": 0.7596, "weighted_f1": 0.9582, "mcc": 0.9534, "bin_acc": 0.9891, "dr": 0.9868, "fpr": 0.0018, "bin_f1": 0.9931, "auc": 0.9996, "train_time": 352.4155}
+{"ds": "ddosx", "tag": "CNNBiLSTM", "seed": 0, "acc": 0.9505, "macro_f1": 0.7329, "macro_p": 0.7387, "macro_r": 0.7334, "weighted_f1": 0.9581, "mcc": 0.9413, "bin_acc": 0.9965, "dr": 0.9959, "fpr": 0.001, "bin_f1": 0.9978, "auc": 0.9999, "train_time": 64.6175}

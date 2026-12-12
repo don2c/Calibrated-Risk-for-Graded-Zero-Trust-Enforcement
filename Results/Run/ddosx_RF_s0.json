@@ -1,0 +1,31 @@
+{
+ "ds": "ddosx",
+ "tag": "RF",
+ "seed": 0,
+ "acc": 0.7811746305809664,
+ "macro_f1": 0.6017979235160409,
+ "macro_p": 0.5758084349369832,
+ "macro_r": 0.6496231686362441,
+ "weighted_f1": 0.7132489109113358,
+ "mcc": 0.7678974973817205,
+ "bin_acc": 0.8105152316393804,
+ "dr": 0.7624835965978128,
+ "fpr": 0.0014649645174178573,
+ "bin_f1": 0.8650539828181347,
+ "auc": 0.9981443607858698,
+ "per_class_f1": [
+  0.6819868109021213,
+  0.9608000804100915,
+  0.9714350035933536,
+  0.9749133564382831,
+  0.0,
+  4.064297181409905e-05,
+  0.9563744066634763,
+  0.2688330871491876
+ ],
+ "train_time": 23.930553197860718,
+ "correction": {
+  "reason": "mapped seven RandomForest probability columns through model.classes_ because Portmap is absent from training",
+  "old_prediction_sha256": "8af961a41142caa02f20cbd847aac263f1de0023f2caa6dad0a707fdffe2c808"
+ }
+}
