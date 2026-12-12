@@ -1,0 +1,8 @@
+data/raw/
+data/processed/
+reproduced/
+.venv/
+__pycache__/
+*.pyc
+*.E.npy
+*.E.npy.t
